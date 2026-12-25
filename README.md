@@ -4,9 +4,7 @@ MultiPlayerSessionPlugin
 **MultiPlayerSessionPlugin**: A C++ multiplayer Steam plugin designed to simplify your development workflow.
 
 - **Date**: 2023/09/30
-- **Author**: Abdul Moez
 - **Version**: 0.1.0 (Initial Release)
-- **Study**: Undergraduate at GCU Lahore, Pakistan
 
 Supported Engine Version
 ------------------------
